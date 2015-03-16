@@ -1,2 +1,2 @@
-#HomeSmartHome
-Under construction...
+#focus
+Coming soon!
